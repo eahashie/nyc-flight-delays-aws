@@ -58,7 +58,7 @@ figures/      Charts and architecture diagram
 ## Limitations
 
 - Most of the delay isn't explained by weather or schedule. The models' R² is low, which makes sense since a lot of delay comes from things this data doesn't have, like late incoming planes, crew issues and air traffic control.
-- Frontier only had about 1,300 flights, so its number is less reliable than the bigger airlines'.
+- Frontier only had about 1,300 flights, so its number is less reliable than the bigger airlines.
 - Weather is measured hourly at the airport, so a storm that hits mid-hour or somewhere along the route won't show up.
 
 ## Credits
